@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "golang/go context.md",
+                "file": "golang/go map.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "go context"
+              "title": "go map"
             }
           }
         ],
@@ -200,6 +200,7 @@
   },
   "active": "b935c7f5d6137e01",
   "lastOpenFiles": [
+    "golang/go context.md",
     "идеи для задач из прака.md",
     "пробелы.md",
     "Без названия.md",
@@ -222,7 +223,6 @@
     "golang/sync/sync errgroup.md",
     "golang/sync/sync package.md",
     "golang/go philosophy.md",
-    "golang/go context.md",
     "golang/go compiler.md",
     "golang/go closures.md",
     "golang/sync/sync atomic (атомики).md",
