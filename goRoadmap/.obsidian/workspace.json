@@ -11,14 +11,10 @@
             "id": "e98965ac973fdb04",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ddia2/глава 1/OLAP OLTP HTAP.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "OLAP OLTP HTAP"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -185,8 +181,11 @@
   },
   "active": "e98965ac973fdb04",
   "lastOpenFiles": [
-    "ddia2/глава 1/размещение в Облаке vs Локально.md",
+    "golang/go goroutine.md",
+    "golang/go philosophy.md",
+    "архитектура/design patterns.md",
     "ddia2/глава 1/OLAP OLTP HTAP.md",
+    "ddia2/глава 1/размещение в Облаке vs Локально.md",
     "ddia2/глава 1",
     "инфраструктура/databases.md",
     "Без названия 1.canvas",
@@ -213,9 +212,6 @@
     "контесты/тиньк контест.md",
     "контесты/l2.md",
     "контесты/тиньк контест код.md",
-    "golang/go SOLID.md",
-    "golang/sync/sync errgroup.md",
-    "golang/sync/sync package.md",
     "golang/Лекции",
     "контесты",
     "z cv",
