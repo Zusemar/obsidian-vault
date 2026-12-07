@@ -15,7 +15,7 @@
               "state": {
                 "file": "ddia2/OLAP OLTP HTAP.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "OLAP OLTP HTAP"
