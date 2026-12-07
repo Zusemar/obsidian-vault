@@ -2,7 +2,8 @@
 
 Есть три варианта обработки данных поступающих в приложение 
 OLTP -  online transaction processing
+	такой вариант обработки даты поступающий в приложение состоит в 
+OLAP - online analytical processing
 	qwe
-OLAP - online analytics processing
-	
-HTAP - hybrid transaction analytics processing
+HTAP - hybrid transaction/analytical processing
+	qwe
