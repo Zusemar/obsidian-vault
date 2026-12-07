@@ -39,14 +39,17 @@
             "id": "9c60ee10958558fa",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "ddia2/OLAP OLTP HTAP.md",
-                "mode": "source",
-                "source": false
+                "file": "Без названия 1.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "OLAP OLTP HTAP"
+              "icon": "lucide-layout-dashboard",
+              "title": "Без названия 1"
             }
           }
         ],
@@ -105,7 +108,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -214,14 +218,15 @@
   },
   "active": "9c60ee10958558fa",
   "lastOpenFiles": [
-    "пробелы.md",
+    "Без названия.canvas",
+    "Без названия 1.canvas",
     "ddia2/OLAP OLTP HTAP.md",
+    "пробелы.md",
     "ddia2",
     "идеи для задач из прака.md",
     "z cv/ALGORITHMS_OVERVIEW.md",
     "golang/go context.md",
     "Без названия.md",
-    "Без названия.canvas",
     "golang/sync/sync Mutex.md",
     "golang/sync/sync.Cond.md",
     "golang/sync/sync.Map.md",
@@ -241,7 +246,6 @@
     "golang/go philosophy.md",
     "golang/go compiler.md",
     "golang/go closures.md",
-    "golang/sync/sync atomic (атомики).md",
     "golang/Лекции",
     "контесты",
     "z cv",
