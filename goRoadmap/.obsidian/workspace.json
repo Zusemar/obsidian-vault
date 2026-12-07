@@ -39,12 +39,14 @@
             "id": "9c60ee10958558fa",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "ddia2/OLAP OLTP HTAP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "примечания к выпуску 1.15.1"
+              "icon": "lucide-file",
+              "title": "OLAP OLTP HTAP"
             }
           }
         ],
@@ -212,9 +214,12 @@
   },
   "active": "9c60ee10958558fa",
   "lastOpenFiles": [
-    "golang/go context.md",
-    "идеи для задач из прака.md",
     "пробелы.md",
+    "ddia2/OLAP OLTP HTAP.md",
+    "ddia2",
+    "идеи для задач из прака.md",
+    "z cv/ALGORITHMS_OVERVIEW.md",
+    "golang/go context.md",
     "Без названия.md",
     "Без названия.canvas",
     "golang/sync/sync Mutex.md",
@@ -231,7 +236,6 @@
     "контесты/l2.md",
     "контесты/тиньк контест код.md",
     "golang/go SOLID.md",
-    "z cv/ALGORITHMS_OVERVIEW.md",
     "golang/sync/sync errgroup.md",
     "golang/sync/sync package.md",
     "golang/go philosophy.md",
@@ -251,7 +255,6 @@
     "golang",
     "memory",
     "api",
-    "сети",
     "golang/Pasted image 20260326222928.png",
     "golang/Pasted image 20260323152645.png",
     "Pasted image 20260323152430.png",
