@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ddia2/глава 1/размещение в Облаке vs Локально.md",
-                "mode": "source",
+                "file": "ddia2/глава 1/OLAP OLTP HTAP.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "размещение в Облаке vs Локально"
+              "title": "OLAP OLTP HTAP"
             }
           }
         ]
@@ -185,8 +185,8 @@
   },
   "active": "e98965ac973fdb04",
   "lastOpenFiles": [
-    "ddia2/глава 1/OLAP OLTP HTAP.md",
     "ddia2/глава 1/размещение в Облаке vs Локально.md",
+    "ddia2/глава 1/OLAP OLTP HTAP.md",
     "ddia2/глава 1",
     "инфраструктура/databases.md",
     "Без названия 1.canvas",
