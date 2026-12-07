@@ -18,7 +18,7 @@
   "pageOwners": {
     "79b7e39e-d378-4f6c-9857-52e34e421d8f": "golang/sync/sync atomic (атомики).md",
     "aec9ee06-96fc-47cd-a3c1-163e4cacfc82": "golang/sync/sync WaitGroup.md",
-    "2c2ddf08-cf2b-4169-b550-6e329abd8662": "ddia2/OLAP OLTP HTAP.md"
+    "2c2ddf08-cf2b-4169-b550-6e329abd8662": "ddia2/глава 1/OLAP OLTP HTAP.md"
   },
   "eraserRadiusPx": 8,
   "mouseInk": false,

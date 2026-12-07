@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ddia2/OLAP OLTP HTAP.md",
-                "mode": "preview",
+                "file": "ddia2/глава 1/Без названия.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "OLAP OLTP HTAP"
+              "title": "Без названия"
             }
           }
         ]
@@ -183,8 +183,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "db41f4e3ead2cfbd",
+  "active": "e98965ac973fdb04",
   "lastOpenFiles": [
+    "ddia2/глава 1/OLAP OLTP HTAP.md",
+    "ddia2/глава 1/Без названия.md",
     "ddia2/глава 1",
     "инфраструктура/databases.md",
     "Без названия 1.canvas",
@@ -192,7 +194,6 @@
     "Excalidraw/Drawing 2026-12-07 06.56.33.excalidraw.md",
     "Excalidraw",
     "Без названия.canvas",
-    "ddia2/OLAP OLTP HTAP.md",
     "пробелы.md",
     "ddia2",
     "идеи для задач из прака.md",
@@ -226,7 +227,6 @@
     "Untitled",
     "golang",
     "golang",
-    "memory",
     "golang/Pasted image 20260326222928.png",
     "golang/Pasted image 20260323152645.png",
     "Pasted image 20260323152430.png",
